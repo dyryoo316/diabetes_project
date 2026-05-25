@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+requests
+streamlit
+scikit-learn
+openai
+boto3
+shap
+matplotlib
